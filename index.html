@@ -18,6 +18,10 @@
   <body>
     <h1>The 2004 tsunami</h1>
     <p>The map shows the land that was flooded.</p>
+    <p>
+      This is an estimate. Dark red: probably flooded. Light red: possibly
+      flooded. No red means the place was dry, or nobody measured it.
+    </p>
 
     <div id="map"></div>
 
@@ -43,7 +47,7 @@
           id: "flood-area",
           type: "fill",
           source: "flood",
-          paint: { "fill-color": "red" },
+          paint: { "fill-color": "red", "fill-opacity": 0.5 },
         });
 
         map.addLayer({
