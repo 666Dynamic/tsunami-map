@@ -45,6 +45,16 @@
           source: "flood",
           paint: { "fill-color": "red" },
         });
+
+        map.addLayer({
+          id: "flood-line",
+          type: "line",
+          source: "flood",
+          paint: {
+            "line-color": "red",
+            "line-width": ["interpolate", ["linear"], ["zoom"], 5, 6, 12, 1],
+          },
+        });
       });
     </script>
   </body>
