@@ -2,15 +2,22 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Tsunami map</title>
     <link
       rel="stylesheet"
       href="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.css"
     />
     <style>
+      body {
+        max-width: 700px;
+        margin: 0 auto;
+        padding: 16px;
+        font-family: sans-serif;
+        line-height: 1.5;
+      }
       #map {
         height: 450px;
-        background: lightgray;
       }
     </style>
   </head>
@@ -41,6 +48,7 @@
         map.addSource("flood", {
           type: "geojson",
           data: FLOOD,
+          tolerance: 0,
         });
 
         map.addLayer({
@@ -56,7 +64,7 @@
           source: "flood",
           paint: {
             "line-color": "red",
-            "line-width": ["interpolate", ["linear"], ["zoom"], 5, 6, 12, 1],
+            "line-width": ["interpolate", ["linear"], ["zoom"], 5, 2, 12, 1],
           },
         });
       });
