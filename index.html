@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Tsunami map</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.css"
+    />
+    <style>
+      #map {
+        height: 450px;
+        background: lightgray;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>The 2004 tsunami</h1>
+    <p>The map shows the land that was flooded.</p>
+
+    <div id="map"></div>
+
+    <script src="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.js"></script>
+
+    <script>
+      const map = new maplibregl.Map({
+        container: "map",
+        style: "https://tiles.openfreemap.org/styles/liberty",
+        center: [98.6, 8.2],
+        zoom: 7,
+      });
+      map.addControl(new maplibregl.NavigationControl());
+    </script>
+  </body>
+</html>
