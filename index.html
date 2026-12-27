@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Tsunami map</title>
+    <title>The 2004 tsunami</title>
     <link
       rel="stylesheet"
       href="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.css"
@@ -19,19 +19,106 @@
       #map {
         height: 450px;
       }
+      img {
+        max-width: 100%;
+      }
     </style>
   </head>
 
   <body>
     <h1>The 2004 tsunami</h1>
-    <p>The map shows the land that was flooded.</p>
+
+    <p>
+      On the morning of 26 December 2004 a magnitude 9.1 earthquake shook the
+      sea floor near Sumatra, Indonesia. It was one of the strongest ever
+      recorded. A magnitude 9 earthquake releases about 32 times more energy
+      than a magnitude 8.
+    </p>
+    <p>
+      The sea floor moved up and pushed the water above it. This made waves that
+      crossed the whole Indian Ocean. They reached Sumatra in about 20 minutes,
+      Thailand in about 2 hours and the last coasts after about 7 hours. There
+      was no warning system in the Indian Ocean, so most people had no idea they
+      were coming.
+    </p>
+    <p>More than 220,000 people died.</p>
+
+    <h2>How far did the water reach?</h2>
+
+    <div id="map"></div>
+
     <p>
       This is an estimate. Dark red: probably flooded. Light red: possibly
       flooded. No red means the place was dry, or nobody measured it.
     </p>
 
-    <div id="map"></div>
-    
+    <h2>The worst hit places</h2>
+
+    <ul>
+      <li>
+        <b>Aceh, Indonesia:</b> the closest to the earthquake. In one place the
+        water reached land 50 m above the sea. In some places it went up to 5 km
+        inland.
+      </li>
+      <li>
+        <b>Sri Lanka:</b> more than 30,000 people died. In the village of
+        Peraliya the waves hit a crowded train.
+      </li>
+      <li>
+        <b>Khao Lak, Thailand:</b> the waves destroyed beach hotels and the
+        fishing village of Ban Nam Khem.
+      </li>
+    </ul>
+
+    <h2>A stone in Tangalle</h2>
+
+    <img
+      src="tangalle.jpg"
+      alt="Memorial stone for Jörg Groß in Tangalle, Sri Lanka"
+    />
+    <p>
+      I saw this stone by the road in Tangalle, Sri Lanka. It is in memory of
+      Jörg Groß and the 2004 tsunami. People there told me that his partner
+      survived and later helped the local community.
+    </p>
+
+    <h2>The girl who knew</h2>
+
+    <p>
+      Tilly Smith, 10, from England, was on Mai Khao beach in Phuket. She had
+      learned about tsunamis at school two weeks earlier, and she saw that the
+      sea looked the same as in that lesson. She warned her parents, and the
+      beach was cleared in time. Nobody died there.
+    </p>
+
+    <h2>The island that remembered</h2>
+
+    <p>
+      Simeulue island is very close to where the earthquake started. A tsunami
+      killed many people there in 1907, and families passed the story on: if the
+      ground shakes and the sea pulls back, run to the hills. In 2004 people did
+      exactly that. Only about 7 of 78,000 people died.
+    </p>
+
+    <h2>What everyone should know</h2>
+
+    <ul>
+      <li>
+        A long or strong earthquake near the sea is a warning. Do not wait for a
+        siren.
+      </li>
+      <li>
+        If the sea suddenly pulls back, run. But it does not always pull back
+        first.
+      </li>
+      <li>Go to high ground, or to a high floor of a strong building.</li>
+      <li>
+        The first wave is often not the biggest. Stay up there until officials
+        say it is safe.
+      </li>
+    </ul>
+    <p>The Indian Ocean has had its own warning system since 2006.</p>
+
     <p>Data: NOAA, GEDTM30 (CC BY 4.0), Copernicus GLO-30 (© DLR, Airbus).</p>
 
     <script src="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.js"></script>
